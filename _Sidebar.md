@@ -1,1 +1,1 @@
-custom sidebar
+`Git, Settings`
